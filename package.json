@@ -7,14 +7,16 @@
   "scripts": {
     "prepublish": "npm run build",
     "build": "tsc",
-    "check-admin": "bash scripts/check-admin.sh",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "check-admin-next": "bash scripts/check-admin-next.sh",
+    "prepack": "npm run check-admin-next"
   },
   "author": "Nubo <support@nubosoftware.com>",
   "license": "ISC",
   "files": [
     "dist/**/*",
-    "admin/**/*"
+    "admin/**/*",
+    "!admin/__tests__/**"
   ],
   "devDependencies": {
     "typescript": "^4.9.4"
