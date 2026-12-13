@@ -6,13 +6,15 @@
   "types": "dist/main.d.ts",
   "scripts": {
     "prepublish": "npm run build",
-    "build": "tsc && rm -rf dist/assets && cp -a src/assets dist",
+    "build": "tsc",
+    "check-admin": "bash scripts/check-admin.sh",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Nubo <support@nubosoftware.com>",
   "license": "ISC",
   "files": [
-    "dist/**/*"
+    "dist/**/*",
+    "admin/**/*"
   ],
   "devDependencies": {
     "typescript": "^4.9.4"
