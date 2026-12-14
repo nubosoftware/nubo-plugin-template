@@ -83,7 +83,8 @@ class MyModule implements PluginModule {
         this.logger.info("[PLUGIN] initialized!");        
         return {              
             staticFoldersPlugins: [{
-                path: "assets/admin_plugin",
+                // Admin console pages (plugin API v2): the root admin/ folder, relative to dist/main.js
+                path: "../admin",
                 staticFolder: "admin"
             }]         
         };
