@@ -1,12 +1,12 @@
-// Admin console pages of this plugin, plugin API v2 (the new admin console, nubo-admin `next/`).
-// Contract and every export: nubo-admin/next/src/plugin-api/README.md. Import only from '@/plugin-api' (plus vue,
+// Admin console pages of this plugin, plugin API v2 (the nubo-admin console).
+// Contract and every export: nubo-admin/src/plugin-api/README.md. Import only from '@/plugin-api' (plus vue,
 // vue-router, lucide-vue-next and the other packages the console ships) and from files inside this folder.
 import { Puzzle } from 'lucide-vue-next'
 import { defineAdminPlugin } from '@/plugin-api'
 
 export default defineAdminPlugin({
   // Must equal the plugin id management gives this plugin (the package name in package.json): management copies this
-  // folder to next/src/plugins/<id>/ and the console refuses a descriptor whose id differs from its folder.
+  // folder to src/plugins/<id>/ and the console refuses a descriptor whose id differs from its folder.
   id: 'plugin-template',
 
   routes: [

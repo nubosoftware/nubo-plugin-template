@@ -8,8 +8,9 @@
     "prepublish": "npm run build",
     "build": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "check-admin-next": "bash scripts/check-admin-next.sh",
-    "prepack": "npm run check-admin-next"
+    "check-admin": "bash scripts/check-admin.sh",
+    "check-admin-next": "bash scripts/check-admin.sh",
+    "prepack": "npm run check-admin"
   },
   "author": "Nubo <support@nubosoftware.com>",
   "license": "ISC",
